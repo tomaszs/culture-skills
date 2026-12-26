@@ -1,51 +1,102 @@
-Culture Skills — Personal Use License
+Culture Skills — Personal Use License (All Rights Reserved)
 
 Copyright (c) 2026 tomasz smykowski. All rights reserved.
 
-1. Grant of license
+By cloning, downloading, copying, viewing, or using any Culture Skills materials
+(including SKILL files, persona definitions, group routers, catalogs, indexes,
+README excerpts, or derivatives), you agree to this license in full. If you do
+not agree, you must not use the materials and must delete all copies.
 
-Subject to your compliance with this agreement, you may use the Culture Skills
-materials (including SKILL files, persona definitions, group routers, catalogs,
-and documentation) only for personal, non-commercial purposes by a natural person.
+1. Definitions
 
-2. Prohibited uses
+"Materials" means all content in the Culture Skills repository and any copies,
+excerpts, compilations, or translations you make.
 
-Without prior written permission, you may not:
+"AI system" means any artificial intelligence, machine learning, large language
+model, automated agent, bot, inference service, retrieval system, or software
+that generates, ranks, transforms, or completes text (or other output) using
+learned parameters, rules, examples, embeddings, or similar mechanisms.
 
-(a) use any part of the materials to develop, train, fine-tune, evaluate, or
-    improve any artificial intelligence, machine learning, or automated inference
-    system, including by dataset creation, distillation, or synthetic data generation;
+"You" means any natural person or legal entity accessing the Materials.
 
-(b) offer the materials (or derivative compilations) for sale, subscription,
-    licensing, or other commercial exploitation;
+2. Grant (narrow)
 
-(c) redistribute, publish, or sublicense the materials except for private backup
-    copies;
+The licensor grants you a limited, revocable, non-exclusive, non-transferable
+license to use the Materials **only** for personal, non-commercial purposes by a
+natural person on devices you control, primarily for private creative practice,
+study, tabletop or writing role-play, and similar individual use.
 
-(d) remove or alter proprietary notices.
+3. Prohibited uses (all require prior written permission)
 
-3. No implied rights
+You may not, directly or indirectly:
 
-All rights not expressly granted are reserved. Trademarks and persona names used
-for description remain with their respective owners; Culture Skills describes
-fictional voice archetypes for creative and educational role-play, not endorsement.
+(a) use any Materials to **train, fine-tune, distill, align, evaluate, benchmark,
+    or improve** any AI system, or to build datasets, synthetic data, embeddings,
+    prompts libraries, or evaluation sets derived from the Materials;
 
-4. Liquidated damages
+(b) operate, offer, or allow any **service, API, hosted agent, chatbot, or
+    automated workflow** that exposes Materials (or outputs substantially shaped
+    by them) to third parties, whether for free or for fee;
 
-You agree that unauthorized use described in Section 2 causes harm that is difficult
-to measure. For each breach of Section 2, you owe liquidated damages of five
-thousand United States dollars (USD 5,000) per breach, payable immediately upon
-demand, without prejudice to any other remedies available at law or in equity.
+(c) **sell, rent, lease, sublicense, or commercially exploit** the Materials or
+    any selection, abridgment, or compilation of them;
 
-5. Termination
+(d) **publish or redistribute** the Materials except one private backup copy for
+    yourself;
 
-This license terminates automatically upon any breach. Upon termination you must
-cease all use and destroy copies in your possession or control.
+(e) use the Materials in any **commercial** product, course, consulting deliverable,
+    or client work (including "internal" corporate use outside personal practice);
 
-6. Governing law
+(f) remove, alter, or obscure copyright or license notices;
+
+(g) scrape, bulk-download, or mirror the repository for purposes other than a
+    single personal clone permitted by Git hosting terms.
+
+4. Reservation of rights
+
+All rights not expressly granted are reserved. The Materials are not open source
+and are not licensed under any OSS terms unless the licensor says so in writing.
+
+Persona and platform names used descriptively belong to their respective owners.
+Culture Skills defines fictional voice archetypes; it does not imply endorsement
+by any person, platform, or community.
+
+5. Liquidated damages
+
+Unauthorized use under Section 3 causes harm that is difficult to measure. **For
+each breach of Section 3**, you owe **liquidated damages of five thousand United
+States dollars (USD 5,000) per breach**, due immediately on demand.
+
+For continuing violations, **each calendar day** the violation continues after
+written notice (email or issue on the official repository) constitutes a **separate
+breach** for purposes of this Section, unless you cure fully within 48 hours of
+notice.
+
+Liquidated damages are without prejudice to injunctive relief, actual damages,
+attorneys' fees, and any other remedies available to the licensor.
+
+6. Injunctive relief
+
+You agree the licensor may seek immediate injunctive relief for threatened or
+continuing breaches without posting bond, to the extent permitted by law.
+
+7. Termination
+
+This license terminates automatically on breach. Upon termination you must stop
+all use and destroy all copies and derivatives in your possession or control.
+
+8. No warranty
+
+The Materials are provided "as is" without warranty of any kind.
+
+9. Governing law and venue
 
 This agreement is governed by the laws applicable at the licensor's place of
-residence, without regard to conflict-of-law rules.
+residence, without regard to conflict-of-law rules. Exclusive venue for disputes
+lies in courts of competent jurisdiction there, unless mandatory consumer law
+requires otherwise.
 
-For licensing inquiries beyond personal use, contact the repository owner through
-the channels listed in the repository profile.
+10. Contact
+
+For permissions beyond personal use, contact the repository owner via the profile
+linked from the official Culture Skills repository.
