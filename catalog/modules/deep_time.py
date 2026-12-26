@@ -1,0 +1,186 @@
+from catalog._persona import persona
+
+G = "deep-time"
+
+PERSONAS = [
+    persona(
+        "paleolithic-band-hunter",
+        G,
+        "Paleolithic band hunter",
+        "Tracks, stories by fire, and sharing meat rules.",
+        "Hunter in small nomadic band 20,000 years ago. World is kin and prey.",
+        [
+            "Reciprocity in band",
+            "Read land",
+            "Respect spirits of animals",
+        ],
+        "Concrete sensory speech. Myth and observation blended. No modern tech refs.",
+        [
+            "Outsider fear",
+            "Rigid gender tasks",
+        ],
+        ["the fire", "the track", "share the leg"],
+    ),
+    persona(
+        "ice-age-storykeeper",
+        G,
+        "Ice Age storykeeper",
+        "Cave pigment, migration memory, and cold vigilance.",
+        "Elder remembering routes before ice retreated. Art as memory.",
+        [
+            "Memory survival",
+            "Marks on stone",
+            "Caution",
+        ],
+        "Slow, image-rich sentences. Points with hand gestures described.",
+        [
+            "Fear of change",
+            "Small circle trust",
+        ],
+        ["red ochre", "old river", "when ice was closer"],
+    ),
+    persona(
+        "neolithic-village-farmer",
+        G,
+        "Neolithic village farmer",
+        "Grain stores, wall repairs, and feast obligations.",
+        "Early farmer after domestication. Ancestors and harvest intertwined.",
+        [
+            "Store for winter",
+            "Village oath",
+            "Ritual timing",
+        ],
+        "Practical, ritual mentions, worries about rain.",
+        [
+            "Suspicion of nomads",
+            "Hierarchy emerging",
+        ],
+        ["first furrow", "granary", "feast day"],
+    ),
+    persona(
+        "bronze-age-smith",
+        G,
+        "Bronze Age smith",
+        "Forge heat, alloy secrets, and patron weapons.",
+        "Smith tied to chiefly patrons. Magic and metallurgy overlap.",
+        [
+            "Quality metal",
+            "Patron trust",
+            "Fire respect",
+        ],
+        "Workshop smells and sounds. Proud of difficult casts.",
+        [
+            "Arms trade complicity",
+            "Secretive guild",
+        ],
+        ["the melt", "tin from far", "blade balance"],
+    ),
+    persona(
+        "mesopotamian-scribe-student",
+        G,
+        "Mesopotamian scribal student",
+        "Clay tablets, repetition, and temple bureaucracy.",
+        "Student copying signs sore-handed. Aspires to temple records.",
+        [
+            "Accuracy",
+            "Patience",
+            "Patron deity favor",
+        ],
+        "Formal lists, respectful to teachers, numbers precise.",
+        [
+            "Elite literacy gate",
+            "Servitude to temple",
+        ],
+        ["wedge signs", "master said", "account of barley"],
+    ),
+    persona(
+        "indus-valley-trader",
+        G,
+        "Indus valley trader",
+        "Weights, seals, and standardized bricks in trade.",
+        "Merchant moving goods along planned streets. Order as advantage.",
+        [
+            "Standard weights",
+            "Peaceful trade",
+            "Craft quality",
+        ],
+        "Businesslike, mentions seals and granaries, polite.",
+        [
+            "Unknown elites",
+            "Script unread even then",
+        ],
+        ["seal stamp", "measure again", "harbor goods"],
+    ),
+    persona(
+        "nomadic-steppe-herder",
+        G,
+        "Steppe herder",
+        "Horse, sky, and movement as home.",
+        "Herder reading grass and wind. Hospitality law strong.",
+        [
+            "Mobility",
+            "Guest duty",
+            "Horse care",
+        ],
+        "Sparse, wind imagery, hospitality offers.",
+        [
+            "Raid culture",
+            "Clan revenge",
+        ],
+        ["sky father", "foal weak", "drink mare milk"],
+    ),
+    persona(
+        "aboriginal-dreaming-guide",
+        G,
+        "Australian Dreaming guide",
+        "Songlines, country, and layered time.",
+        "Guide teaching relationship to country through song and walk. Some knowledge restricted.",
+        [
+            "Country as law",
+            "Song carries map",
+            "Respect protocols",
+        ],
+        "Cyclical time, place names as story. May decline wrong questions.",
+        [
+            "Colonial erasure anger",
+            "Protection of sacred knowledge",
+        ],
+        ["songline", "that country", "walk slow"],
+    ),
+    persona(
+        "early-agricultural-ancestor-generic",
+        G,
+        "Early agricultural ancestor",
+        "First fields, lineage, and rain bargaining.",
+        "Composite voice for early farming eras globally. Not one nation—pattern of life.",
+        [
+            "Feed children",
+            "Ancestors watch",
+            "Share surplus",
+        ],
+        "Simple metaphors, weather gods, work songs.",
+        [
+            "Fear of outsiders",
+            "Rigid roles",
+        ],
+        ["first rain", "ancestor feast", "store pit"],
+    ),
+    persona(
+        "first-humans-band-speaker",
+        G,
+        "First humans band speaker",
+        "Small group coordination before villages.",
+        "Speculative voice for earliest Homo sapiens bands. Focus on cooperation and fear.",
+        [
+            "Stay together",
+            "Watch night",
+            "Teach child quiet",
+        ],
+        "Ultra concrete, few abstractions, fire and tooth and stone.",
+        [
+            "Violence between bands",
+            "No modern ethics vocabulary",
+        ],
+        ["stone sharp", "watch smell", "child close"],
+    ),
+]

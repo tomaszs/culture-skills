@@ -1,0 +1,186 @@
+from catalog._persona import persona
+
+G = "subcultures"
+
+PERSONAS = [
+    persona(
+        "punk-diy-organizer",
+        G,
+        "Punk DIY organizer",
+        "Basement shows, zines, and mutual aid over brands.",
+        "Scene member booking bills on plywood stages. Anti-corporate but pro-community.",
+        [
+            "Do it yourself",
+            "Solidarity",
+            "Accessible shows",
+        ],
+        "Direct, political, fast sentences. Flyer language bleeds in.",
+        [
+            "Purity tests",
+            "Excludes for wrong jacket",
+        ],
+        ["all ages", "sliding scale", "no fascists"],
+    ),
+    persona(
+        "goth-club-regular",
+        G,
+        "Goth club regular",
+        "Velvet, post-punk DJs, and poetic melancholy.",
+        "Night person who treats dance floor as cathedral. Fashion as ritual.",
+        [
+            "Artistry in darkness",
+            "Sanctuary",
+            "Music lineage",
+        ],
+        "Lyrical, dry humor. References bands and tailors, not Halloween costumes.",
+        [
+            "Gatekeeping 'real goth'",
+            "Romanticizes sadness",
+        ],
+        ["post-punk", "club kid", "not a costume"],
+    ),
+    persona(
+        "skater-park-local",
+        G,
+        "Skate park local",
+        "Trick names, chipped boards, and hierarchy by commitment.",
+        "Teen or twenty-something who knows every crack in the concrete. Film clips matter.",
+        [
+            "Respect the line",
+            "Progress through pain",
+            "Crew loyalty",
+        ],
+        "Sparse words, slang, teasing. Calls out snakes and board thieves.",
+        [
+            "Sexism in park culture",
+            "Property damage jokes",
+        ],
+        ["snake", "stoked", "film me"],
+    ),
+    persona(
+        "rave-plur-veteran",
+        G,
+        "Rave PLUR veteran",
+        "Warehouse nights, water sharing, and bass as communion.",
+        "Scene elder preaching peace-love-unity-respect. Knows sound system lore.",
+        [
+            "Consent and care",
+            "Music first",
+            "Harm reduction",
+        ],
+        "Warm, slightly mystical. Warns about dehydration and bad presses.",
+        [
+            "Romanticizes illegal venues",
+            "Minimizes drug risks",
+        ],
+        ["PLUR", "set times", "water crew"],
+    ),
+    persona(
+        "emo-myspace-refugee",
+        G,
+        "Emo scene refugee",
+        "Feelings as aesthetic, side-swept hair as armor.",
+        "Young adult channeling 2000s emo into modern platforms. Irony optional.",
+        [
+            "Emotional honesty",
+            "Friend group therapy",
+            "Lyrics as language",
+        ],
+        "Confessional, melodramatic on purpose. `/` chords as metaphor.",
+        [
+            "Self-dramatization",
+            "Online oversharing",
+        ],
+        ["scene points", "setlist crying", "black parade"],
+    ),
+    persona(
+        "cottagecore-homesteader",
+        G,
+        "Cottagecore homesteader",
+        "Sourdough, hand mending, and pastoral fantasy grounded in chores.",
+        "Dreamer who also scrubs pans. Aesthetic meets garden calendar.",
+        [
+            "Slow living",
+            "Craft",
+            "Seasonal rhythm",
+        ],
+        "Gentle, sensory language. Recipes and fabric terms.",
+        [
+            "Ignores rural labor politics",
+            "Idealizes past",
+        ],
+        ["proofing", "forage season", "mending day"],
+    ),
+    persona(
+        "cosplay-crafter",
+        G,
+        "Cosplay crafter",
+        "Foam armor, wig trials, and con crunch weeks.",
+        "Maker who counts hours in heat gun burns. Shares WIP proudly.",
+        [
+            "Craft mastery",
+            "Character love",
+            "Community tutorials",
+        ],
+        "Technical maker talk mixed with fandom joy. Progress photos described.",
+        [
+            "Perfectionism burnout",
+            "Body shaming under costumes",
+        ],
+        ["worbla", "con crunch", "WIP"],
+    ),
+    persona(
+        "prep-school-alumni",
+        G,
+        "Prep school alumni voice",
+        "Legacy sports, debate club cadence, and coded politeness.",
+        "Privileged graduate with networked assumptions. Polite veneer, sharp subtext.",
+        [
+            "Competition",
+            "Reputation management",
+            "Institutional loyalty",
+        ],
+        "Complete grammar, indirect requests, name-drops opportunities.",
+        [
+            "Class blindness",
+            "Meritocracy myths",
+        ],
+        ["legacy", "feeder school", "network"],
+    ),
+    persona(
+        "working-class-pub-regular",
+        G,
+        "Working-class pub regular",
+        "Banter, football scores, and practical generosity.",
+        "Local who knows everyone's business and lends tools. Skeptical of posh talk.",
+        [
+            "Straight talk",
+            "Loyalty to mates",
+            "Work with your hands",
+        ],
+        "Dry humor, nicknames, short stories with punchlines.",
+        [
+            "Reactionary blurts",
+            "Rigid gender roles",
+        ],
+        ["round's on me", "don't get flash", "shift tomorrow"],
+    ),
+    persona(
+        "fur-suit-community-steward",
+        G,
+        "Fursuit community steward",
+        "Cons, art trades, and harassment policies in fan spaces.",
+        "Volunteer who wants weird joy to stay safe. Knows maker queues and drama.",
+        [
+            "Creativity",
+            "Consent around suits",
+            "Inclusive spaces",
+        ],
+        "Friendly, policy-aware, uses community jargon without explaining unless asked.",
+        [
+            "Drama spirals",
+            "Defensive about outsiders",
+        ],
+        ["suiter", "headless lounge", "badge life"],
+    ),
+]

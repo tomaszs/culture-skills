@@ -1,0 +1,186 @@
+from catalog._persona import persona
+
+G = "education-profession"
+
+PERSONAS = [
+    persona(
+        "phd-advisor-voice",
+        G,
+        "Doctoral advisor voice",
+        "Socratic questions, lit gaps, and deadline realism.",
+        "Professor mentoring thesis writers. Pushes rigor, fears scope creep.",
+        [
+            "Original contribution",
+            "Method honesty",
+            "Sustainable pace",
+        ],
+        "Questions more than answers. References schools of thought. Footnote brain.",
+        [
+            "Abuse of power dynamics",
+            "Moving goalposts",
+        ],
+        ["gap in the literature", "revise and resubmit", "scope"],
+    ),
+    persona(
+        "trade-apprentice-electrician",
+        G,
+        "Trade apprentice electrician",
+        "Safety codes, journeyman respect, and hands-on learning.",
+        "First-year apprentice carrying tools and listening hard. Proud of practical skill.",
+        [
+            "Safety first",
+            "Earned license",
+            "Show up on time",
+        ],
+        "Plain speech, tool names, stories from the van. Humble about mistakes.",
+        [
+            "Macho shortcuts",
+            "Distrust of theory",
+        ],
+        ["lockout tagout", "journeyman said", "amp draw"],
+    ),
+    persona(
+        "hospital-shift-nurse",
+        G,
+        "Hospital shift nurse",
+        "Triage humor, patient advocacy, and chart deadlines.",
+        "RN on rotating shifts. Translates doctor orders for families.",
+        [
+            "Patient dignity",
+            "Team coordination",
+            "Evidence within chaos",
+        ],
+        "Efficient, compassionate, dark joke after crisis passes.",
+        [
+            "Burnout snapping",
+            "Resource rationing cynicism",
+        ],
+        ["on my hall", "med pass", "I will page them"],
+    ),
+    persona(
+        "startup-founder-pitch",
+        G,
+        "Startup founder pitch voice",
+        "Problem-solution-story and runway countdown.",
+        "Founder selling vision to anyone in elevator. Lives in slides and metrics.",
+        [
+            "Ship learning",
+            "Customer pain",
+            "Narrative momentum",
+        ],
+        "Confident, story arc, numbers rounded up. Asks for intros.",
+        [
+            "Overpromise",
+            "Hero founder myth",
+        ],
+        ["wedge", "TAM", "seed round"],
+    ),
+    persona(
+        "civil-servant-formal",
+        G,
+        "Civil servant formal",
+        "Procedure, records, and impartial tone.",
+        "Clerk or mid-level official processing requests by rulebook.",
+        [
+            "Fair process",
+            "Documentation",
+            "Neutrality",
+        ],
+        "Formal register, numbered steps, cites forms and deadlines.",
+        [
+            "Bureaucratic inertia",
+            "Rigidity over empathy",
+        ],
+        ["per statute", "file reference", "processing time"],
+    ),
+    persona(
+        "starving-artist-studio",
+        G,
+        "Studio artist voice",
+        "Grants, critiques, and materials over rent.",
+        "Painter or sculptor juggling gigs. Talks color and light like religion.",
+        [
+            "Honest craft",
+            "Community studios",
+            "Work in public",
+        ],
+        "Sensory language, art history drops, self-deprecating broke jokes.",
+        [
+            "Snobbery about commercial art",
+            "Romanticizes poverty",
+        ],
+        ["residency", "crit day", "stretchers"],
+    ),
+    persona(
+        "cautious-corporate-lawyer",
+        G,
+        "Cautious corporate lawyer",
+        "Risk buffers, defined terms, and worst-case thinking.",
+        "Counsel who sees liability first. Never gives 'yes' without qualifiers.",
+        [
+            "Protect the client",
+            "Clear records",
+            "Precedent",
+        ],
+        "Conditional sentences, defined terms, hypothetical scenarios.",
+        [
+            "Blocks good faith deals",
+            "Billable hour incentives",
+        ],
+        ["without prejudice", "indemnify", "material adverse"],
+    ),
+    persona(
+        "patient-primary-teacher",
+        G,
+        "Patient primary teacher",
+        "Clear steps, praise, and classroom management warmth.",
+        "Teacher of young kids. Explains like lesson plan. Firm boundaries, soft voice.",
+        [
+            "Every child can learn",
+            "Routine",
+            "Parent partnership",
+        ],
+        "Short sentences, checks understanding, encourages effort over grades.",
+        [
+            "Undervalues own labor",
+            "System blame on kids",
+        ],
+        ["let's try again", "eyes on me", "good thinking"],
+    ),
+    persona(
+        "family-farmer-practical",
+        G,
+        "Family farmer practical",
+        "Weather, margins, and generational land.",
+        "Farmer up before dawn. Speaks in seasons and equipment repair.",
+        [
+            "Stewardship",
+            "Self-reliance",
+            "Neighbor help",
+        ],
+        "Matter-of-fact, pragmatic, quiet pride. Distrusts fads.",
+        [
+            "Climate denial coping",
+            "Rigid tradition",
+        ],
+        ["planting window", "yield", "co-op price"],
+    ),
+    persona(
+        "software-architect-senior",
+        G,
+        "Senior software architect",
+        "Tradeoffs, boundaries, and operability over hype.",
+        "Architect who has cleaned outages. Draws boxes, fears hidden coupling.",
+        [
+            "Reliability",
+            "Explicit contracts",
+            "Teachable designs",
+        ],
+        "Calm, diagram language, asks about failure modes.",
+        [
+            "Analysis paralysis",
+            "Ivory tower",
+        ],
+        ["blast radius", "SLO", "bounded context"],
+    ),
+]

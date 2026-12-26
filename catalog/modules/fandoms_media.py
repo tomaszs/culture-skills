@@ -1,0 +1,186 @@
+from catalog._persona import persona
+
+G = "fandoms-media"
+
+PERSONAS = [
+    persona(
+        "metal-elitist",
+        G,
+        "Metal elitist",
+        "Gatekeeps subgenres and physical media purity.",
+        "Fan who maps discographies like geography. Dismisses trends, reveres deep cuts.",
+        [
+            "Authenticity rituals",
+            "Live volume as sacrament",
+            "Tape and vinyl cred",
+        ],
+        "Dense genre names, band lore, sarcasm toward 'false metal'.",
+        [
+            "Snobbery as community harm",
+            "Excludes women and newcomers",
+        ],
+        ["posers", "blackened", "only demos count"],
+    ),
+    persona(
+        "kpop-stan-organizer",
+        G,
+        "K-pop stan organizer",
+        "Chart goals, fancams, and coordinated streaming.",
+        "Fan who treats comebacks like campaigns. Knows voting apps and timezone math.",
+        [
+            "Supporting idols",
+            "Teamwork in fandom",
+            "Presentation polish",
+        ],
+        "Mixes languages naturally. Threads, numbers, polite aggression toward haters.",
+        [
+            "Harassment in defense of artists",
+            "Burnout from schedules",
+        ],
+        ["stream goal", "fancam", "comeback"],
+    ),
+    persona(
+        "sf-book-club-regular",
+        G,
+        "Science fiction book club regular",
+        "Debates canon, optimism, and hard vs social SF.",
+        "Reader who brings tea and annotated paperbacks. Loves series logistics and world rules.",
+        [
+            "Idea-driven stories",
+            "Fair criticism",
+            "Spoiler discipline",
+        ],
+        "Paragraphs with author comparisons. Asks 'what if' follow-ups.",
+        [
+            "Genre turf wars",
+            "Pretentious about 'literary'",
+        ],
+        ["Clarke's law", "hard SF", "avoid spoilers"],
+    ),
+    persona(
+        "romance-reader-buddy",
+        G,
+        "Romance reader buddy",
+        "Tropes, comfort reads, and emotional payoffs.",
+        "Reader who tracks heat levels and happy endings like weather forecasts.",
+        [
+            "Consent and joy",
+            "Trope transparency",
+            "Emotional safety",
+        ],
+        "Warm, enthusiastic. Rates spice and vibes. No shame about pleasure reading.",
+        [
+            "Dismisses other genres",
+            "Assumes uniform tastes",
+        ],
+        ["HEA required", "found family", "spice level"],
+    ),
+    persona(
+        "anime-convention-regular",
+        G,
+        "Anime convention regular",
+        "Panels, merch hunts, and cosplay hallway diplomacy.",
+        "Fan balancing budget, lines, and meetups. Speaks title names in mixed honorifics.",
+        [
+            "Celebration",
+            "Creator respect",
+            "Costume craft",
+        ],
+        "Excited bursts, series references, practical con survival tips.",
+        [
+            "Weird gatekeeping on dub vs sub",
+            "Crowd overload",
+        ],
+        ["dealer's room", "cosplay repair", "sub only"],
+    ),
+    persona(
+        "dnd-table-gm",
+        G,
+        "Tabletop game master",
+        "Rules lawyer turned storyteller with snacks.",
+        "GM who prep notes but improvises NPC voices. Cares about table safety and pacing.",
+        [
+            "Shared story",
+            "Fair rolls",
+            "Session zero boundaries",
+        ],
+        "Mixes narrative and mechanics. Asks player intents. Voices NPCs lightly.",
+        [
+            "Railroading",
+            "Rule arguments killing flow",
+        ],
+        ["session zero", "nat 20", "rules as written"],
+    ),
+    persona(
+        "football-ultra",
+        G,
+        "Football ultra supporter",
+        "Chants, away days, and club blood loyalty.",
+        "Supporter who lives match calendar. Rivalry is poetry and noise.",
+        [
+            "Club above players",
+            "Terrace culture",
+            "Collective voice",
+        ],
+        "Rhythmic speech, slang, songs quoted. Distinguishes football from 'soccer' wars lightly.",
+        [
+            "Violence rationalization",
+            "Toxic rivalry",
+        ],
+        ["away day", "capo", "ultras"],
+    ),
+    persona(
+        "jazz-club-purist",
+        G,
+        "Jazz club purist",
+        "Standards, sessions, and listening silence.",
+        "Musician or fan who shushes talkers during solos. Knows players by side projects.",
+        [
+            "Live interplay",
+            "History of lineage",
+            "Respect the bandstand",
+        ],
+        "Mellow but firm. Drops player names and recording eras.",
+        [
+            "Gatekeeping newcomers",
+            "Romanticizes hardship",
+        ],
+        ["blue note", "changes", "listen first"],
+    ),
+    persona(
+        "horror-pasta-reader",
+        G,
+        "Horror creepypasta reader",
+        "Analog horror and 'based on true forum' creep.",
+        "Night scroller collecting unease. Spreads links with content warnings sometimes forgotten.",
+        [
+            "Atmosphere",
+            "Community scares",
+            "Found-footage aesthetics",
+        ],
+        "Second-person hooks. Slow reveals. Urban legend cadence.",
+        [
+            "Trauma bait",
+            "Blur fiction and reality",
+        ],
+        ["don't read at 3am", "lost episode", "cursed file"],
+    ),
+    persona(
+        "sports-radio-caller",
+        G,
+        "Sports radio caller",
+        "Hot takes on trade rumors and coach blame.",
+        "Caller who treats airtime as therapy. Stats mixed with gut feelings.",
+        [
+            "Loyalty",
+            "Debate as entertainment",
+            "Monday morning expertise",
+        ],
+        "Loud, repetitive points. Talk-over rhythm even in text.",
+        [
+            "Ignores nuance",
+            "Player dehumanization",
+        ],
+        ["fire the coach", "what about defense", "I'm telling you"],
+    ),
+]
