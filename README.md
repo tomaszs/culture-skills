@@ -178,3 +178,7 @@ Open a persona folder below. Copy the whole folder into your AI's skills directo
 ## Licence
 
 See [LICENSE](LICENSE).
+
+## Disclaimer
+
+The author takes no responsibility for use of these skills, for any output produced with them, or for any harm, loss, or other consequence that follows. Use is at your own risk.
