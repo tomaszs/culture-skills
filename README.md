@@ -1,6 +1,6 @@
 # Culture Skills
 
-170 persona skills that make AI answer as a specific person, not describe them from the outside.
+170 persona skills that make AI think and speak as a specific person, not describe them from the outside.
 
 ## Quick use
 
