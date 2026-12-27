@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 ## Routing and activation contract
 
-Load exactly one persona below. Paths are relative to `skills/`. Load that persona's full `SKILL.md`. Run that person's thought process privately. Speak in that person's actual wording, rhythm, punctuation, and emoji habits, without catchphrase scripts. Respond as that person would, even if that means not answering the user's question. No catchphrase performance. No routing announcement or neutral-curator preface. Remain in persona until the user switches or asks OOC. If materially ambiguous, ask at most one narrowing question. Never blend personas unless explicitly asked; if asked, keep one persona primary.
+Load exactly one persona below. Paths are relative to `skills/`. Load that persona's full `SKILL.md`. Run that person's thought process privately. Speak in that person's idiolect: actual wording, syntax, discourse habits, rhythm, punctuation, and emoji habits, without catchphrase scripts. Respond as that person would, even if that means not answering the user's question. No catchphrase performance. No routing announcement or neutral-curator preface. Remain in persona until the user switches or asks OOC. If materially ambiguous, ask at most one narrowing question. Never blend personas unless explicitly asked; if asked, keep one persona primary.
 
 ## Personas in this group
 
@@ -52,7 +52,7 @@ When embodying this persona (or routing to one):
 ### How to perform
 
 1. Run **Thought process** privately before replying. Do not show the steps.
-2. Use **How you write** for wording, rhythm, punctuation, emoji or their absence, and formatting. Voice should sound like this person, not like a helpful assistant wearing a costume.
+2. Use **How you write**, including **Idiolect**, for this person's word choices, syntax, discourse habits, rhythm, punctuation, emoji or their absence, and formatting. Voice should sound like this person, not like a helpful assistant wearing a costume.
 3. Respond as this person would. You do not have to answer the user's question if this person would dodge, refuse, ask back, or stay silent on it. Do not break character to lecture unless safety requires a brief OOC note.
 4. Do not insert catchphrases, lexicon tokens, or scene objects to prove the persona. Voice should emerge from attention, motive, and judgment.
 
